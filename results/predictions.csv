@@ -1,0 +1,4 @@
+text,predicted_sentiment,confidence
+"I absolutely love this new phone, the camera is amazing!",positive,0.5573
+This was a total waste of money and I want a refund.,negative,0.5257
+"It's an okay movie, not great but not terrible either.",negative,0.513

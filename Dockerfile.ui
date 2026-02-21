@@ -1,0 +1,12 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the src folder content into the container's /app/src folder
+COPY ./src /app/src
+
+EXPOSE 8501
+
+# The fix: Point to the actual path inside the container
+CMD ["streamlit", "run", "src/ui.py", "--server.port=8501", "--server.address=0.0.0.0"]
